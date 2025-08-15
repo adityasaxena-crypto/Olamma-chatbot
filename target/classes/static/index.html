@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ollama Chat</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Ollama Chat (Spring Boot)</h1>
+      <div class="controls">
+        <label>
+          Model
+          <select id="modelSelect"></select>
+        </label>
+        <label class="stream-toggle">
+          <input type="checkbox" id="streamToggle" /> Stream
+        </label>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+    </header>
+
+    <main id="chatContainer" class="chat"></main>
+
+    <footer>
+      <textarea id="messageInput" rows="3" placeholder="Type your message..."></textarea>
+      <button id="sendBtn">Send</button>
+    </footer>
+  </div>
+
+  <script src="/main.js" type="module"></script>
+</body>
+</html>
